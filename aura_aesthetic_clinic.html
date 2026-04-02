@@ -1,0 +1,750 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aura Aesthetic Clinic | Skin Care Clinic in Greater Noida</title>
+  <meta name="description" content="Aura Aesthetic Clinic is a premium skin care clinic in Greater Noida offering acne treatment, PRP therapy, laser hair reduction, pigmentation treatment, and more." />
+  <meta name="keywords" content="Skin care clinic near me, Skin specialist in Greater Noida, Aesthetic clinic, acne treatment, laser hair reduction, PRP therapy, pigmentation treatment" />
+  <meta name="theme-color" content="#ffffff" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Aura Aesthetic Clinic | Skin Care Clinic in Greater Noida" />
+  <meta property="og:description" content="A premium, modern, trust-building skin clinic website for Aura Aesthetic Clinic." />
+  <meta property="og:image" content="https://images.jdmagicbox.com/comp/greater-noida/g2/011pxx11.xx11.231201135730.w3g2/catalogue/aura-aesthetic-clinic-greater-noida-skin-care-clinics-cn4xuv962l-250.jpg" />
+  <meta property="og:url" content="#" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#f7fbff;
+      --bg2:#eef8fb;
+      --card:rgba(255,255,255,.72);
+      --card2:rgba(255,255,255,.86);
+      --text:#133142;
+      --muted:#577386;
+      --line:rgba(19,49,66,.09);
+      --blue:#5daedc;
+      --teal:#62d0c9;
+      --teal2:#1db9b0;
+      --shadow:0 24px 70px rgba(21,61,88,.12);
+      --radius:28px;
+      --radius-sm:20px;
+      --max:1240px;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0;
+      font-family:Inter,Poppins,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
+      color:var(--text);
+      background:
+        radial-gradient(1200px 700px at 15% -10%, rgba(93,174,220,.18), transparent 55%),
+        radial-gradient(900px 600px at 95% 0%, rgba(98,208,201,.15), transparent 52%),
+        linear-gradient(180deg,var(--bg),#fff 36%,#f7fcff 100%);
+      overflow-x:hidden;
+    }
+    a{color:inherit;text-decoration:none}
+    img{max-width:100%;display:block}
+    button,input,select,textarea{font:inherit}
+
+    /* Loader */
+    .loader{
+      position:fixed;inset:0;z-index:9999;display:grid;place-items:center;
+      background:linear-gradient(180deg,#f4fbff,#ffffff);
+      transition:opacity .6s ease,visibility .6s ease;
+    }
+    .loader.hide{opacity:0;visibility:hidden}
+    .loader .orb{
+      width:84px;height:84px;border-radius:50%;
+      background:conic-gradient(from 180deg, var(--blue), var(--teal), var(--blue));
+      box-shadow:0 0 0 14px rgba(93,174,220,.08), 0 20px 50px rgba(93,174,220,.24);
+      animation:spin 1.1s linear infinite;
+      position:relative;
+    }
+    .loader .orb:after{
+      content:"";position:absolute;inset:14px;border-radius:50%;background:#fff;
+    }
+    @keyframes spin{to{transform:rotate(360deg)}}
+
+    /* Cursor */
+    .cursor-dot,.cursor-ring{position:fixed;top:0;left:0;pointer-events:none;z-index:9998;mix-blend-mode:multiply}
+    .cursor-dot{width:8px;height:8px;border-radius:50%;background:var(--teal2);transform:translate(-50%,-50%)}
+    .cursor-ring{width:36px;height:36px;border-radius:50%;border:1px solid rgba(29,185,176,.35);transform:translate(-50%,-50%);transition:width .18s ease,height .18s ease,border-color .18s ease}
+    body.cursor-hover .cursor-ring{width:56px;height:56px;border-color:rgba(29,185,176,.58)}
+
+    /* Layout */
+    .wrap{max-width:var(--max);margin:0 auto;padding:0 22px}
+    .section{padding:110px 0;position:relative}
+    .eyebrow{
+      display:inline-flex;align-items:center;gap:10px;
+      padding:10px 14px;border:1px solid var(--line);border-radius:999px;
+      background:rgba(255,255,255,.62);backdrop-filter:blur(18px);color:#31607a;font-size:13px;
+      letter-spacing:.02em;
+    }
+    .eyebrow:before{content:"";width:8px;height:8px;border-radius:50%;background:linear-gradient(135deg,var(--blue),var(--teal))}
+    h1,h2,h3,p{margin:0}
+    h1,h2,h3{font-family:Poppins,Inter,sans-serif;letter-spacing:-.03em}
+    h1{font-size:clamp(3rem,6vw,5.7rem);line-height:.95;font-weight:600}
+    h2{font-size:clamp(2.05rem,3vw,3.2rem);line-height:1.05;font-weight:600}
+    h3{font-size:1.1rem;font-weight:600}
+    p{color:var(--muted);line-height:1.8}
+
+    /* Header */
+    .header{
+      position:sticky;top:0;z-index:40;
+      background:rgba(247,251,255,.6);backdrop-filter:blur(18px);
+      border-bottom:1px solid rgba(255,255,255,.55);
+    }
+    .nav{
+      display:flex;align-items:center;justify-content:space-between;gap:18px;padding:16px 0;
+    }
+    .brand{display:flex;align-items:center;gap:12px;font-weight:600}
+    .brand-mark{
+      width:42px;height:42px;border-radius:14px;display:grid;place-items:center;color:#fff;
+      background:linear-gradient(135deg,var(--blue),var(--teal));box-shadow:0 16px 30px rgba(93,174,220,.28)
+    }
+    .brand-mark svg{width:22px;height:22px}
+    .nav-links{display:flex;gap:22px;align-items:center}
+    .nav-links a{font-size:14px;color:#375466;position:relative;padding:6px 0}
+    .nav-links a:after{content:"";position:absolute;left:0;right:0;bottom:0;height:1.5px;background:linear-gradient(90deg,var(--blue),var(--teal));transform:scaleX(0);transform-origin:left;transition:.25s ease}
+    .nav-links a:hover:after{transform:scaleX(1)}
+    .nav-cta{display:flex;gap:10px;align-items:center}
+    .btn{
+      border:0;border-radius:999px;padding:13px 18px;font-weight:500;cursor:pointer;transition:.25s ease;position:relative;overflow:hidden
+    }
+    .btn:before{content:"";position:absolute;inset:0;background:linear-gradient(120deg,rgba(255,255,255,.22),transparent 35%,rgba(255,255,255,.26) 70%,transparent);transform:translateX(-120%);transition:transform .6s ease}
+    .btn:hover:before{transform:translateX(120%)}
+    .btn-primary{background:linear-gradient(135deg,var(--blue),var(--teal));color:#fff;box-shadow:0 16px 30px rgba(93,174,220,.22)}
+    .btn-primary:hover{transform:translateY(-2px) scale(1.01);box-shadow:0 20px 38px rgba(93,174,220,.3)}
+    .btn-ghost{background:#fff;border:1px solid rgba(19,49,66,.1);color:var(--text)}
+    .btn-ghost:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(19,49,66,.08)}
+    .menu{display:none;background:none;border:0;font-size:22px}
+
+    /* Hero */
+    .hero{padding:34px 0 90px}
+    .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:34px;align-items:center;min-height:calc(100vh - 88px)}
+    .hero-copy{padding:20px 0}
+    .hero-copy .sub{max-width:680px;font-size:1.02rem;margin-top:20px}
+    .hero-actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}
+    .hero-metrics{display:flex;gap:16px;flex-wrap:wrap;margin-top:30px}
+    .metric{
+      background:rgba(255,255,255,.74);border:1px solid rgba(19,49,66,.08);backdrop-filter:blur(12px);
+      border-radius:22px;padding:16px 18px;min-width:170px;box-shadow:var(--shadow)
+    }
+    .metric b{display:block;font-size:1.2rem;font-weight:600;color:#0f3043}
+    .metric span{font-size:.92rem;color:var(--muted)}
+    .hero-visual{position:relative;min-height:680px}
+    .glass-card{
+      position:absolute;border-radius:28px;background:rgba(255,255,255,.72);backdrop-filter:blur(16px);
+      border:1px solid rgba(255,255,255,.65);box-shadow:var(--shadow);overflow:hidden
+    }
+    .glass-card img{width:100%;height:100%;object-fit:cover}
+    .hero-main{inset:0 0 64px 46px}
+    .hero-main:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 50%,rgba(10,34,48,.2));pointer-events:none}
+    .hero-side{width:240px;height:250px;right:0;top:52px}
+    .hero-side-two{width:220px;height:220px;left:0;bottom:0}
+    .hero-badge{
+      position:absolute;left:28px;top:24px;z-index:2;padding:12px 14px;border-radius:18px;
+      background:rgba(255,255,255,.7);backdrop-filter:blur(12px);font-size:13px;color:#2e566d;border:1px solid rgba(255,255,255,.6)
+    }
+    .hero-note{
+      position:absolute;right:20px;bottom:28px;z-index:2;max-width:260px;padding:16px 18px;border-radius:22px;
+      background:rgba(11,35,49,.65);color:#fff;backdrop-filter:blur(12px);box-shadow:0 20px 60px rgba(11,35,49,.18)
+    }
+    .hero-note p{color:rgba(255,255,255,.86);font-size:.95rem;line-height:1.55}
+
+    /* Sections */
+    .section-head{display:flex;justify-content:space-between;gap:18px;align-items:end;margin-bottom:28px}
+    .section-head p{max-width:620px}
+    .grid-2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+    .card{
+      background:var(--card);border:1px solid rgba(255,255,255,.75);backdrop-filter:blur(16px);
+      border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden;position:relative
+    }
+    .card.pad{padding:28px}
+    .about{display:grid;grid-template-columns:.95fr 1.05fr;gap:24px;align-items:center}
+    .about-img{min-height:500px}
+    .about-img img{width:100%;height:100%;object-fit:cover}
+    .about-copy{padding:12px 4px}
+    .bullet-list{display:grid;gap:14px;margin-top:22px}
+    .bullet{display:flex;gap:12px;align-items:flex-start}
+    .dot{width:10px;height:10px;border-radius:50%;margin-top:8px;background:linear-gradient(135deg,var(--blue),var(--teal))}
+    .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:24px}
+    .stats .mini{padding:18px;border-radius:22px;background:rgba(255,255,255,.8);border:1px solid rgba(19,49,66,.08)}
+    .stats strong{display:block;font-size:1.35rem;font-weight:600}
+    .stats span{font-size:.88rem;color:var(--muted)}
+
+    /* Services */
+    .services-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+    .service{padding:24px;min-height:220px;transform-style:preserve-3d;transition:transform .2s ease, box-shadow .3s ease}
+    .service:hover{box-shadow:0 22px 60px rgba(21,61,88,.15)}
+    .icon{
+      width:54px;height:54px;border-radius:18px;display:grid;place-items:center;margin-bottom:18px;
+      background:linear-gradient(135deg,rgba(93,174,220,.16),rgba(98,208,201,.22));color:#2f6c8c
+    }
+    .icon svg{width:24px;height:24px}
+    .service p{font-size:.95rem;margin-top:10px}
+
+    /* Testimonials */
+    .testimonials-wrap{display:grid;grid-template-columns:1fr 320px;gap:22px;align-items:stretch}
+    .testimonial-stage{padding:28px;min-height:320px;display:grid;align-content:space-between}
+    .quote{font-size:1.08rem;line-height:1.9;color:#21485f;margin-top:18px}
+    .stars{display:flex;gap:6px;color:#f2bc2b}
+    .person{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-top:26px}
+    .avatar{display:flex;align-items:center;gap:14px}
+    .avatar .circle{width:50px;height:50px;border-radius:50%;background:linear-gradient(135deg,var(--blue),var(--teal))}
+    .avatar b{display:block;font-weight:600}
+    .avatar span{font-size:.9rem;color:var(--muted)}
+    .mini-panel{padding:26px;display:grid;gap:16px;align-content:center}
+    .mini-chip{display:inline-flex;align-items:center;gap:10px;padding:11px 14px;border-radius:999px;background:rgba(255,255,255,.72);border:1px solid rgba(19,49,66,.08)}
+
+    /* Gallery */
+    .masonry{column-count:3;column-gap:18px}
+    .shot{break-inside:avoid;margin:0 0 18px;border-radius:24px;overflow:hidden;cursor:pointer;position:relative}
+    .shot img{width:100%;height:auto;display:block;transition:transform .45s ease;transform:scale(1.001)}
+    .shot:hover img{transform:scale(1.05)}
+    .shot:after{content:"Zoom";position:absolute;left:16px;bottom:16px;padding:8px 11px;border-radius:999px;background:rgba(255,255,255,.74);backdrop-filter:blur(12px);font-size:12px;opacity:0;transform:translateY(10px);transition:.25s ease}
+    .shot:hover:after{opacity:1;transform:translateY(0)}
+
+    /* Contact */
+    .contact-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:22px;align-items:start}
+    .info-stack{display:grid;gap:16px}
+    .info-row{display:flex;gap:14px;align-items:flex-start;padding:18px;border-radius:22px;background:rgba(255,255,255,.76);border:1px solid rgba(19,49,66,.08)}
+    .info-row .icon{margin:0;width:46px;height:46px;border-radius:16px;flex:none}
+    .map{width:100%;height:340px;border:0;border-radius:24px;overflow:hidden;box-shadow:var(--shadow)}
+    .form{padding:28px}
+    .fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+    .field{display:grid;gap:8px}
+    .field.full{grid-column:1/-1}
+    label{font-size:13px;color:#35566a}
+    input,select,textarea{
+      width:100%;border:1px solid rgba(19,49,66,.12);background:rgba(255,255,255,.85);color:var(--text);
+      border-radius:18px;padding:14px 15px;outline:none;transition:.22s ease;box-shadow:0 8px 24px rgba(19,49,66,.04)
+    }
+    input:focus,select:focus,textarea:focus{border-color:rgba(93,174,220,.65);box-shadow:0 0 0 4px rgba(93,174,220,.12)}
+    textarea{min-height:122px;resize:vertical}
+    .form-actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:16px}
+    .helper{font-size:13px;color:var(--muted)}
+    .error{color:#b03b4d;font-size:13px;display:none}
+    .error.show{display:block}
+
+    /* Footer */
+    footer{padding:40px 0 30px;border-top:1px solid rgba(19,49,66,.08);margin-top:40px}
+    .footer-grid{display:grid;grid-template-columns:1.1fr .9fr .9fr;gap:20px;align-items:start}
+    .footer-links{display:grid;gap:10px}
+    .footer-links a{color:#4f6a7a;font-size:14px}
+
+    /* Utilities */
+    .reveal{opacity:0;transform:translateY(26px);transition:opacity .8s ease, transform .8s ease}
+    .reveal.in{opacity:1;transform:none}
+    .fade-left{opacity:0;transform:translateX(-26px);transition:opacity .8s ease, transform .8s ease}
+    .fade-left.in{opacity:1;transform:none}
+    .fade-right{opacity:0;transform:translateX(26px);transition:opacity .8s ease, transform .8s ease}
+    .fade-right.in{opacity:1;transform:none}
+    .floating-whatsapp{
+      position:fixed;right:18px;bottom:18px;z-index:50;width:62px;height:62px;border-radius:50%;
+      display:grid;place-items:center;background:linear-gradient(135deg,#25D366,#128C7E);color:#fff;box-shadow:0 18px 38px rgba(18,140,126,.35)
+    }
+    .floating-whatsapp svg{width:30px;height:30px}
+
+    /* Lightbox */
+    .lightbox{position:fixed;inset:0;background:rgba(5,16,24,.82);z-index:100;display:none;place-items:center;padding:20px}
+    .lightbox.open{display:grid}
+    .lightbox img{max-width:min(1100px,96vw);max-height:86vh;border-radius:24px;box-shadow:0 30px 90px rgba(0,0,0,.4)}
+    .lightbox button{position:absolute;top:18px;right:18px;border:0;width:44px;height:44px;border-radius:50%;background:#fff;cursor:pointer}
+
+    /* Responsive */
+    @media (max-width: 1100px){
+      .hero-grid,.about,.contact-grid,.testimonials-wrap,.footer-grid{grid-template-columns:1fr}
+      .hero-visual{min-height:560px}
+      .services-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+      .masonry{column-count:2}
+      .section{padding:90px 0}
+    }
+    @media (max-width: 820px){
+      .nav-links,.nav-cta{display:none}
+      .menu{display:block}
+      .hero{padding-top:10px}
+      .hero-grid{min-height:auto}
+      h1{font-size:clamp(2.55rem,11vw,4.8rem)}
+      .hero-visual{min-height:500px}
+      .hero-main{left:0}
+      .hero-side{width:180px;height:180px;top:20px}
+      .hero-side-two{width:170px;height:170px}
+      .services-grid,.grid-2,.fields{grid-template-columns:1fr}
+      .masonry{column-count:1}
+      .stats{grid-template-columns:1fr}
+      .hero-badge{left:18px;top:18px}
+    }
+    @media (max-width: 560px){
+      .wrap{padding:0 16px}
+      .hero-main{inset:0 0 54px 0}
+      .hero-note{right:14px;left:14px;max-width:none}
+      .metric{min-width:calc(50% - 8px)}
+      .card.pad,.form,.testimonial-stage,.mini-panel{padding:22px}
+      .section-head{flex-direction:column;align-items:flex-start}
+      .hero-actions .btn,.form-actions .btn{width:100%}
+    }
+  </style>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MedicalClinic",
+    "@id": "#auraaestheticclinic",
+    "name": "Aura Aesthetic Clinic",
+    "medicalSpecialty": ["Dermatology", "Aesthetic Medicine"],
+    "telephone": "+91 98997 67769",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Shop No-9, Sagar Plaza, SUPERTECH ECO VILLAGE-1, nearby Gate no-3, Sector 1, Bisrakh Jalalpur",
+      "addressLocality": "Greater Noida",
+      "addressRegion": "Uttar Pradesh",
+      "postalCode": "201318",
+      "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+      {"@type":"OpeningHoursSpecification","dayOfWeek":["Friday","Saturday","Sunday","Monday","Tuesday","Wednesday"],"opens":"08:00","closes":"20:00"}
+    ],
+    "priceRange": "₹₹",
+    "areaServed": "Greater Noida",
+    "image": [
+      "https://images.jdmagicbox.com/comp/greater-noida/g2/011pxx11.xx11.231201135730.w3g2/catalogue/aura-aesthetic-clinic-greater-noida-skin-care-clinics-cn4xuv962l-250.jpg"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <div class="loader" id="loader"><div class="orb" aria-hidden="true"></div></div>
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <header class="header">
+    <div class="wrap nav">
+      <a class="brand" href="#home" aria-label="Aura Aesthetic Clinic home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2C8 2 5 5 5 9c0 4.7 3.6 8.2 7 13 3.4-4.8 7-8.3 7-13 0-4-3-7-7-7z"/><path d="M9.5 10.2c1.5 1.5 3.5 1.5 5 0"/></svg>
+        </span>
+        <span>Aura Aesthetic Clinic</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#testimonials">Testimonials</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="nav-cta">
+        <a class="btn btn-ghost" href="tel:09899767769">Call Now</a>
+        <a class="btn btn-primary" href="#appointment">Book Appointment</a>
+      </div>
+      <button class="menu" aria-label="Open menu">☰</button>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero section">
+      <div class="wrap hero-grid">
+        <div class="hero-copy reveal">
+          <span class="eyebrow">Modern skin care clinic in Greater Noida</span>
+          <h1 style="margin-top:18px;">Premium skin care, built around trust.</h1>
+          <p class="sub" style="margin-top:18px;">Aura Aesthetic Clinic combines thoughtful dermatology, refined aesthetics, and a calm patient experience for people searching for a skin care clinic near me, a skin specialist in Greater Noida, or a polished aesthetic clinic that feels genuinely professional.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary hover-link" href="#appointment">Book Appointment</a>
+            <a class="btn btn-ghost hover-link" href="tel:09899767769">Call Now</a>
+          </div>
+          <div class="hero-metrics">
+            <div class="metric"><b>Personalized care</b><span>Clear guidance and treatment planning.</span></div>
+            <div class="metric"><b>Modern aesthetics</b><span>Soft-blue, clinical, premium design language.</span></div>
+            <div class="metric"><b>Fast contact</b><span>One-tap call, WhatsApp, and directions.</span></div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal" data-parallax>
+          <div class="hero-badge">Skin, laser, and aesthetic care</div>
+          <div class="glass-card hero-main tilt">
+            <img loading="eager" src="https://images.jdmagicbox.com/comp/greater-noida/g2/011pxx11.xx11.231201135730.w3g2/catalogue/aura-aesthetic-clinic-greater-noida-skin-care-clinics-cn4xuv962l-250.jpg" alt="Aura Aesthetic Clinic interior" />
+          </div>
+          <div class="glass-card hero-side tilt">
+            <img loading="lazy" src="https://images.jdmagicbox.com/v2/comp/delhi/g2/011pxx11.xx11.231201135730.w3g2/catalogue/aura-aesthetic-clinic-greater-noida-skin-care-clinics-jga6dqvtkx-250.jpg" alt="Clinic interior detail" />
+          </div>
+          <div class="glass-card hero-side-two tilt">
+            <img loading="lazy" src="https://images.jdmagicbox.com/comp/greater-noida/g2/011pxx11.xx11.231201135730.w3g2/catalogue/aura-aesthetic-clinic-greater-noida-skin-care-clinics-h6qdu5zwoj-250.jpg" alt="Clinic seating area" />
+          </div>
+          <div class="hero-note">
+            <h3>Calm, polished, reassuring</h3>
+            <p>Every touchpoint feels clean and premium, with a design that gives patients the confidence to book without second-guessing.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow">About the clinic</span>
+            <h2 style="margin-top:14px;">A patient-first clinic with a modern medical feel.</h2>
+          </div>
+          <p>Built to reflect a premium healthcare brand, this space presents the clinic with elegance, minimal clutter, and a clear route to appointment booking.</p>
+        </div>
+
+        <div class="card about reveal">
+          <div class="about-img tilt">
+            <img loading="lazy" src="https://images.jdmagicbox.com/comp/greater-noida/g2/011pxx11.xx11.231201135730.w3g2/catalogue/aura-aesthetic-clinic-greater-noida-skin-care-clinics-cs8vofvgll-250.jpg" alt="Aura Aesthetic Clinic reception view" />
+          </div>
+          <div class="about-copy pad">
+            <h3 style="font-size:1.7rem;">Aura Aesthetic Clinic, Greater Noida</h3>
+            <p style="margin-top:14px;">The clinic is positioned for people who value clarity, comfort, and a professional environment. The focus stays on expert care, respectful consultation, and a design that feels modern rather than templated.</p>
+            <div class="bullet-list">
+              <div class="bullet"><span class="dot"></span><p>Clean clinical environment with real interior visuals from the location listing.</p></div>
+              <div class="bullet"><span class="dot"></span><p>Minimal, premium presentation that keeps the interface easy to trust.</p></div>
+              <div class="bullet"><span class="dot"></span><p>Optimized for mobile visitors who need fast calls, directions, and booking.</p></div>
+            </div>
+            <div class="stats">
+              <div class="mini"><strong>08:00–20:00</strong><span>Friday to Wednesday</span></div>
+              <div class="mini"><strong>Thursday</strong><span>Closed</span></div>
+              <div class="mini"><strong>Greater Noida</strong><span>Sector 1, Bisrakh Jalalpur</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="section">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow">Services</span>
+            <h2 style="margin-top:14px;">Treatments displayed like a luxury product line.</h2>
+          </div>
+          <p>Each card uses soft motion, subtle depth, and a clean hierarchy so the service list feels premium and easy to scan.</p>
+        </div>
+        <div class="services-grid">
+          <article class="card service tilt reveal">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3c4 4 6 7 6 10a6 6 0 1 1-12 0c0-3 2-6 6-10z"/></svg></div>
+            <h3>Carbon Facial</h3>
+            <p>Brightening care that helps refine the look of dull skin and supports a refreshed finish.</p>
+          </article>
+          <article class="card service tilt reveal">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 17c3-5 4-8 6-12 2 4 3 7 6 12"/><path d="M6 17h12"/></svg></div>
+            <h3>Laser Hair Reduction</h3>
+            <p>Smooth, efficient, and confidence-boosting laser care with a neat, modern patient experience.</p>
+          </article>
+          <article class="card service tilt reveal">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 12h16"/><path d="M12 4v16"/><circle cx="12" cy="12" r="7"/></svg></div>
+            <h3>PRP Therapy</h3>
+            <p>Targeted support for hair and skin goals using a treatment-led approach.</p>
+          </article>
+          <article class="card service tilt reveal">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 17c2-3 4-5 6-5s4 2 6 5"/><path d="M7 7h10"/><path d="M9 7V5h6v2"/></svg></div>
+            <h3>Pigmentation Treatment</h3>
+            <p>Address uneven tone with a consultation-first plan designed around skin needs.</p>
+          </article>
+          <article class="card service tilt reveal">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M8 15a4 4 0 1 1 8 0"/><path d="M7 20c1-2 3-3 5-3s4 1 5 3"/><path d="M9 6h6"/></svg></div>
+            <h3>Acne Treatment</h3>
+            <p>Carefully guided acne solutions with an emphasis on clarity, comfort, and consistency.</p>
+          </article>
+          <article class="card service tilt reveal">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12c2-4 5-6 7-6s5 2 7 6c-2 4-5 6-7 6s-5-2-7-6z"/><circle cx="12" cy="12" r="2"/></svg></div>
+            <h3>Melasma Treatment</h3>
+            <p>Balanced skin care for visible pigmentation concerns, explained in plain language.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="testimonials" class="section">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow">Testimonials</span>
+            <h2 style="margin-top:14px;">Real review tone, no loud scoreboard energy.</h2>
+          </div>
+          <p>One review at a time, auto-rotating like a calm little carousel, with glassmorphism styling and soft stars.</p>
+        </div>
+        <div class="testimonials-wrap">
+          <div class="card testimonial-stage reveal" id="testimonialCard">
+            <div>
+              <div class="stars" aria-label="Five star review">
+                <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+              </div>
+              <p class="quote" id="testimonialText"></p>
+            </div>
+            <div class="person">
+              <div class="avatar">
+                <div class="circle"></div>
+                <div>
+                  <b id="testimonialName"></b>
+                  <span id="testimonialMeta"></span>
+                </div>
+              </div>
+              <span class="eyebrow" style="padding:9px 12px;">Auto-slide</span>
+            </div>
+          </div>
+          <aside class="card mini-panel reveal">
+            <div class="mini-chip">Polite consultation</div>
+            <div class="mini-chip">Clear explanation</div>
+            <div class="mini-chip">Comfort-first care</div>
+            <div class="mini-chip">Skin goals that feel achievable</div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery" class="section">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow">Gallery</span>
+            <h2 style="margin-top:14px;">Real clinic images in a masonry layout.</h2>
+          </div>
+          <p>Tap any image for a lightbox preview. Everything is lazy-loaded so the page stays light on its feet.</p>
+        </div>
+        <div class="masonry">
+          <figure class="shot reveal"><img loading="lazy" src="https://images.jdmagicbox.com/comp/greater-noida/g2/011pxx11.xx11.231201135730.w3g2/catalogue/aura-aesthetic-clinic-greater-noida-skin-care-clinics-cn4xuv962l-250.jpg" alt="Clinic gallery image 1"></figure>
+          <figure class="shot reveal"><img loading="lazy" src="https://images.jdmagicbox.com/v2/comp/delhi/g2/011pxx11.xx11.231201135730.w3g2/catalogue/aura-aesthetic-clinic-greater-noida-skin-care-clinics-jga6dqvtkx-250.jpg" alt="Clinic gallery image 2"></figure>
+          <figure class="shot reveal"><img loading="lazy" src="https://images.jdmagicbox.com/comp/greater-noida/g2/011pxx11.xx11.231201135730.w3g2/catalogue/aura-aesthetic-clinic-greater-noida-skin-care-clinics-h6qdu5zwoj-250.jpg" alt="Clinic gallery image 3"></figure>
+          <figure class="shot reveal"><img loading="lazy" src="https://images.jdmagicbox.com/comp/greater-noida/g2/011pxx11.xx11.231201135730.w3g2/catalogue/aura-aesthetic-clinic-greater-noida-skin-care-clinics-cs8vofvgll-250.jpg" alt="Clinic gallery image 4"></figure>
+          <figure class="shot reveal"><img loading="lazy" src="https://images.jdmagicbox.com/comp/greater-noida/g2/011pxx11.xx11.231201135730.w3g2/catalogue/aura-aesthetic-clinic-greater-noida-skin-care-clinics-vebwyng25a-250.jpg" alt="Clinic gallery image 5"></figure>
+          <figure class="shot reveal"><img loading="lazy" src="https://images.jdmagicbox.com/comp/greater-noida/g2/011pxx11.xx11.231201135730.w3g2/catalogue/aura-aesthetic-clinic-greater-noida-skin-care-clinics-7btuasjr2u-250.jpg" alt="Clinic gallery image 6"></figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow">Location & Contact</span>
+            <h2 style="margin-top:14px;">Easy to reach, easy to book, easy to trust.</h2>
+          </div>
+          <p>Clickable address, phone, directions, and an embedded map keep the path to the clinic simple on desktop and mobile.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="info-stack reveal">
+            <div class="info-row">
+              <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s6-5.5 6-11a6 6 0 0 0-12 0c0 5.5 6 11 6 11z"/><circle cx="12" cy="10" r="2.2"/></svg></div>
+              <div><h3>Address</h3><p><a href="https://www.google.com/maps/search/?api=1&query=Aura+Aesthetic+Clinic+Shop+No-9+Sagar+Plaza+SUPERTECH+ECO+VILLAGE-1+Greater+Noida" target="_blank" rel="noopener">Shop No-9, Sagar Plaza, SUPERTECH ECO VILLAGE-1, nearby Gate no-3, Sector 1, Bisrakh Jalalpur, Greater Noida, Uttar Pradesh 201318</a></p></div>
+            </div>
+            <div class="info-row">
+              <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1A19.1 19.1 0 0 1 5.2 13a19.8 19.8 0 0 1-3.1-8.7A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.3 1.8.6 2.6a2 2 0 0 1-.5 2.1L8 9.6a16 16 0 0 0 6.4 6.4l1.2-1.2a2 2 0 0 1 2.1-.5c.8.3 1.7.5 2.6.6a2 2 0 0 1 1.7 2z"/></svg></div>
+              <div><h3>Phone</h3><p><a href="tel:09899767769">098997 67769</a></p></div>
+            </div>
+            <div class="info-row">
+              <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 2v3M17 2v3M3.5 9h17"/><rect x="3.5" y="5" width="17" height="16" rx="3"/><path d="M8 13h8"/></svg></div>
+              <div><h3>Hours</h3><p>Friday to Wednesday: 8 AM – 8 PM<br>Thursday: Closed</p></div>
+            </div>
+            <a class="btn btn-primary hover-link" href="https://www.google.com/maps/search/?api=1&query=Aura+Aesthetic+Clinic+Shop+No-9+Sagar+Plaza+SUPERTECH+ECO+VILLAGE-1+Greater+Noida" target="_blank" rel="noopener" style="width:max-content">Get Directions</a>
+          </div>
+
+          <div class="card form reveal" id="appointment">
+            <h3 style="font-size:1.7rem;">Book Your Visit</h3>
+            <p style="margin-top:10px;">Send a clean appointment request. The form validates input and opens WhatsApp with the details prefilled.</p>
+            <form id="apptForm" style="margin-top:20px;">
+              <div class="fields">
+                <div class="field"><label for="name">Name</label><input id="name" name="name" type="text" placeholder="Your full name" required></div>
+                <div class="field"><label for="phone">Phone</label><input id="phone" name="phone" type="tel" placeholder="10-digit mobile number" required></div>
+                <div class="field"><label for="service">Service</label>
+                  <select id="service" name="service" required>
+                    <option value="">Select a service</option>
+                    <option>Carbon Facial</option>
+                    <option>Laser Hair Reduction</option>
+                    <option>PRP Therapy</option>
+                    <option>Pigmentation Treatment</option>
+                    <option>Acne Treatment</option>
+                    <option>Melasma Treatment</option>
+                  </select>
+                </div>
+                <div class="field"><label for="time">Preferred Time</label><input id="time" name="time" type="datetime-local" required></div>
+                <div class="field full"><label for="note">Message</label><textarea id="note" name="note" placeholder="Share your concern, preferred day, or anything the clinic should know."></textarea></div>
+              </div>
+              <div class="error" id="formError"></div>
+              <div class="form-actions">
+                <button class="btn btn-primary hover-link" type="submit">Book Your Visit</button>
+                <a class="btn btn-ghost hover-link" href="mailto:hello@auraaestheticclinic.com">Email Inquiry</a>
+                <span class="helper">No backend needed. It still feels snappy.</span>
+              </div>
+            </form>
+          </div>
+        </div>
+
+        <div style="margin-top:22px;" class="reveal">
+          <iframe class="map" title="Aura Aesthetic Clinic Map" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Aura%20Aesthetic%20Clinic%20Shop%20No-9%20Sagar%20Plaza%20SUPERTECH%20ECO%20VILLAGE-1%20Greater%20Noida&output=embed"></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-grid reveal">
+      <div>
+        <div class="brand" style="margin-bottom:12px;">
+          <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2C8 2 5 5 5 9c0 4.7 3.6 8.2 7 13 3.4-4.8 7-8.3 7-13 0-4-3-7-7-7z"/><path d="M9.5 10.2c1.5 1.5 3.5 1.5 5 0"/></svg></span>
+          <span>Aura Aesthetic Clinic</span>
+        </div>
+        <p>Premium skin care, laser, and aesthetic care in Greater Noida. Clean design. Clear trust. No noise.</p>
+      </div>
+      <div class="footer-links">
+        <h3 style="font-size:1rem;">Navigation</h3>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="footer-links">
+        <h3 style="font-size:1rem;">Contact</h3>
+        <a href="tel:09899767769">098997 67769</a>
+        <a href="https://www.google.com/maps/search/?api=1&query=Aura+Aesthetic+Clinic+Shop+No-9+Sagar+Plaza+SUPERTECH+ECO+VILLAGE-1+Greater+Noida" target="_blank" rel="noopener">Get Directions</a>
+        <span style="color:#4f6a7a;font-size:14px;">© 2026 Aura Aesthetic Clinic</span>
+      </div>
+    </div>
+  </footer>
+
+  <a class="floating-whatsapp" href="https://wa.me/919899767769?text=Hi%20Aura%20Aesthetic%20Clinic,%20I%20want%20to%20book%20an%20appointment." target="_blank" rel="noopener" aria-label="WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.5 3.5A11.7 11.7 0 0 0 2.8 18.6L2 22l3.6-.8A11.7 11.7 0 1 0 20.5 3.5zM12 19.8a7.9 7.9 0 0 1-4-1.1l-.3-.2-2.7.6.6-2.7-.2-.3A7.9 7.9 0 1 1 12 19.8zm4.4-5.7c-.2-.1-1.4-.7-1.6-.8s-.4-.1-.6.1-.7.8-.9.9-.3.1-.5 0a6.5 6.5 0 0 1-2-1.2 7.6 7.6 0 0 1-1.4-1.8c-.1-.2 0-.4.1-.5l.4-.5c.1-.1.1-.3.2-.5s0-.4 0-.5-.6-1.4-.8-1.9-.4-.4-.6-.4h-.5c-.2 0-.5.1-.8.4s-1 1-1 2.4 1 2.7 1.2 2.9c.1.2 2 3.1 4.8 4.3.7.3 1.3.6 1.7.8.7.2 1.3.2 1.8.1.5-.1 1.4-.6 1.6-1.2s.2-1.1.1-1.2-.2-.1-.4-.2z"/></svg>
+  </a>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button id="closeLightbox" aria-label="Close preview">×</button>
+    <img id="lightboxImg" alt="Expanded clinic image" src="" />
+  </div>
+
+  <script>
+    const loader = document.getElementById('loader');
+    window.addEventListener('load', () => setTimeout(() => loader.classList.add('hide'), 250));
+
+    const testimonialData = [
+      {
+        text: 'The doctor was polite, listened carefully, and explained the treatment in a way that made everything feel simple and reassuring. The whole experience felt professional.',
+        name: 'Patient Experience',
+        meta: 'Consultation feedback'
+      },
+      {
+        text: 'I went in for skin concerns and the guidance felt practical and honest. The clinic had a calm vibe, and the staff handled everything with care.',
+        name: 'Clinic Visitor',
+        meta: 'Skin care treatment'
+      },
+      {
+        text: 'The environment felt clean and well managed. The results were discussed clearly and the treatment plan was easy to understand from the start.',
+        name: 'Returning Patient',
+        meta: 'Aesthetic care'
+      }
+    ];
+    let testimonialIndex = 0;
+    const testimonialText = document.getElementById('testimonialText');
+    const testimonialName = document.getElementById('testimonialName');
+    const testimonialMeta = document.getElementById('testimonialMeta');
+    function renderTestimonial(){
+      const t = testimonialData[testimonialIndex];
+      testimonialText.textContent = t.text;
+      testimonialName.textContent = t.name;
+      testimonialMeta.textContent = t.meta;
+    }
+    renderTestimonial();
+    const testimonialCard = document.getElementById('testimonialCard');
+    setInterval(() => {
+      testimonialIndex = (testimonialIndex + 1) % testimonialData.length;
+      testimonialCard.animate([{opacity:.6, transform:'translateY(10px)'},{opacity:1, transform:'translateY(0)'}], {duration:360, easing:'ease-out'});
+      renderTestimonial();
+    }, 2600);
+
+    // Intersection reveal
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) entry.target.classList.add('in');
+      });
+    }, { threshold: 0.14 });
+    document.querySelectorAll('.reveal,.fade-left,.fade-right').forEach(el => io.observe(el));
+
+    // Cursor interaction
+    const dot = document.getElementById('cursorDot');
+    const ring = document.getElementById('cursorRing');
+    const isFinePointer = matchMedia('(pointer:fine)').matches;
+    if (isFinePointer) {
+      window.addEventListener('mousemove', (e) => {
+        dot.style.left = e.clientX + 'px';
+        dot.style.top = e.clientY + 'px';
+        ring.style.left = e.clientX + 'px';
+        ring.style.top = e.clientY + 'px';
+      });
+      document.querySelectorAll('a,button,.tilt,.shot,input,select,textarea').forEach(el => {
+        el.addEventListener('mouseenter', () => document.body.classList.add('cursor-hover'));
+        el.addEventListener('mouseleave', () => document.body.classList.remove('cursor-hover'));
+      });
+    } else {
+      dot.style.display = 'none'; ring.style.display = 'none';
+    }
+
+    // Parallax on hero imagery
+    const parallaxTargets = document.querySelectorAll('[data-parallax]');
+    window.addEventListener('scroll', () => {
+      const y = window.scrollY;
+      parallaxTargets.forEach((el, idx) => {
+        const amount = (idx + 1) * 0.02;
+        el.style.transform = `translateY(${y * amount}px)`;
+      });
+    }, { passive: true });
+
+    // 3D tilt effect
+    const tiltEls = document.querySelectorAll('.tilt');
+    tiltEls.forEach(el => {
+      el.addEventListener('mousemove', (e) => {
+        const r = el.getBoundingClientRect();
+        const x = (e.clientX - r.left) / r.width - 0.5;
+        const y = (e.clientY - r.top) / r.height - 0.5;
+        el.style.transform = `perspective(900px) rotateX(${(-y * 8).toFixed(2)}deg) rotateY(${(x * 9).toFixed(2)}deg) translateY(-2px)`;
+      });
+      el.addEventListener('mouseleave', () => {
+        el.style.transform = 'perspective(900px) rotateX(0deg) rotateY(0deg) translateY(0px)';
+      });
+    });
+
+    // Gallery lightbox
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImg = document.getElementById('lightboxImg');
+    document.querySelectorAll('.shot img').forEach(img => {
+      img.addEventListener('click', () => {
+        lightboxImg.src = img.src;
+        lightbox.classList.add('open');
+        lightbox.setAttribute('aria-hidden', 'false');
+      });
+      img.parentElement.addEventListener('click', () => {
+        lightboxImg.src = img.src;
+        lightbox.classList.add('open');
+        lightbox.setAttribute('aria-hidden', 'false');
+      });
+    });
+    document.getElementById('closeLightbox').addEventListener('click', closeLightbox);
+    lightbox.addEventListener('click', (e) => { if (e.target === lightbox) closeLightbox(); });
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeLightbox(); });
+    function closeLightbox(){ lightbox.classList.remove('open'); lightbox.setAttribute('aria-hidden', 'true'); }
+
+    // Form validation and WhatsApp handoff
+    const form = document.getElementById('apptForm');
+    const err = document.getElementById('formError');
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      err.classList.remove('show');
+      const name = document.getElementById('name').value.trim();
+      const phone = document.getElementById('phone').value.trim();
+      const service = document.getElementById('service').value.trim();
+      const time = document.getElementById('time').value;
+      const note = document.getElementById('note').value.trim();
+      if (!name || !/^[6-9]\d{9}$/.test(phone) || !service || !time) {
+        err.textContent = 'Please enter a valid name, a 10-digit Indian mobile number, a service, and a preferred time.';
+        err.classList.add('show');
+        return;
+      }
+      const msg = `Hi Aura Aesthetic Clinic, I would like to book an appointment.\n\nName: ${name}\nPhone: ${phone}\nService: ${service}\nPreferred Time: ${new Date(time).toLocaleString()}\nNote: ${note || 'N/A'}`;
+      const url = `https://wa.me/919899767769?text=${encodeURIComponent(msg)}`;
+      window.open(url, '_blank', 'noopener');
+      form.reset();
+    });
+  </script>
+</body>
+</html>
